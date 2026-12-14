@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use TangleTree, please cite it as below."
+title: "TangleTree"
+abstract: "Desktop application for coloured two- to six-way tanglegrams of phylogenetic trees, with conflict mapping, tree distances, ILS test values and cophylogeny tests (ParaFit, PACo, event-based reconciliation)."
+type: software
+authors:
+  - family-names: "Poczai"
+    given-names: "Peter"
+    orcid: "https://orcid.org/0009-0008-1228-4668"
+    affiliation: "Museomics Research Group, Finnish Museum of Natural History & Department of Organismal and Evolutionary Biology, Faculty of Biological and Environmental Sciences, University of Helsinki"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT
+repository-code: "https://github.com/Pangolin69/TangleTree"
+keywords:
+  - phylogenetics
+  - tanglegram
+  - cophylogeny
+  - phylogenetic conflict
+  - cytonuclear discordance

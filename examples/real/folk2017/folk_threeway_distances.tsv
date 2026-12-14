@@ -1,0 +1,126 @@
+tree_1	tree_2	branches	shared_taxa	splits_1	splits_2	shared_splits	RF	nRF	IRF_bits	nIRF	CID_bits	nCID	quartet_distance	quartets_resolved_in_one	moving_taxa	crossings	mean_displacement
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	all branches	70	67	67	9	116	0.866	2987.19	0.941	35.83	0.659	0.476	0.000		222	5.37
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	weak branches collapsed	70	56	40	8	80	0.833	1931.04	0.918	24.48	0.668	0.335	0.222	57	222	5.37
+Nuclear (targeted loci, ML)	Mitochondrion (ML)	all branches	66	63	63	8	110	0.873	2823.99	0.944	36.34	0.671	0.478	0.000			
+Nuclear (targeted loci, ML)	Mitochondrion (ML)	weak branches collapsed	66	53	44	8	81	0.835	2079.53	0.925	27.36	0.669	0.419	0.094			
+Plastid (one IR, ML)	Mitochondrion (ML)	all branches	67	64	64	18	92	0.719	2496.24	0.787	26.82	0.478	0.275	0.000		75	3.40
+Plastid (one IR, ML)	Mitochondrion (ML)	weak branches collapsed	67	39	45	14	56	0.667	1520.09	0.732	16.74	0.455	0.140	0.159	50	75	3.40
+
+tree	compared_with	class	support	best_opposing_support	tips	taxa
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	96.00	99.00	3	H148; H88; H128
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	98.00	99.00	2	H148; H88
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	66	H48; I41; H39; I40; H44; H43; H37; I21; I74; I51; H20; I43; H26; H52; H164; H56; I19; H153; I9; I7; I4; H23; H150; H160; H154; H120; H53; H55; H33; I5; I85; H24; H35; I96; H22; I56; H166; I58; H59; H216; H104; H63; H96; H98; H70; H65; I69; H72; H78; I1; H192; H69; H108; I57; H159; H140; H138; H49; I59; I6; H146; H134; H145; H141; H133; I46
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	46	H48; I41; H39; I40; H44; H43; H37; I21; I74; I51; H20; I43; H26; H52; H164; H56; I19; H153; I9; I7; I4; H23; H150; H160; H154; H120; H53; H55; H33; I5; I85; H24; H35; I96; H22; I56; H166; I58; H59; H216; H104; H63; H96; H98; H70; H65
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	25	H48; I41; H39; I40; H44; H43; H37; I21; I74; I51; H20; I43; H26; H52; H164; H56; I19; H153; I9; I7; I4; H23; H150; H160; H154
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	22	H48; I41; H39; I40; H44; H43; H37; I21; I74; I51; H20; I43; H26; H52; H164; H56; I19; H153; I9; I7; I4; H23
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	75.00	100.00	21	H48; I41; H39; I40; H44; H43; H37; I21; I74; I51; H20; I43; H26; H52; H164; H56; I19; H153; I9; I7; I4
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Not resolved in the other tree	94.00		2	I41; H39
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Not resolved in the other tree	100.00		3	I21; I74; I51
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	3	H52; H164; H56
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	2	H52; H164
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	93.00	98.00	2	I19; H153
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	3	H150; H160; H154
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	2	H160; H154
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	21	H120; H53; H55; H33; I5; I85; H24; H35; I96; H22; I56; H166; I58; H59; H216; H104; H63; H96; H98; H70; H65
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	11	H120; H53; H55; H33; I5; I85; H24; H35; I96; H22; I56
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	10	H53; H55; H33; I5; I85; H24; H35; I96; H22; I56
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	99.00	100.00	9	H53; H55; H33; I5; I85; H24; H35; I96; H22
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	86.00	100.00	2	H53; H55
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	7	H33; I5; I85; H24; H35; I96; H22
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	6	H33; I5; I85; H24; H35; I96
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	100.00	3	I5; I85; H24
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Not resolved in the other tree	99.00		2	I85; H24
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	10	H166; I58; H59; H216; H104; H63; H96; H98; H70; H65
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	3	H166; I58; H59
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	96.00	7	H216; H104; H63; H96; H98; H70; H65
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	6	H104; H63; H96; H98; H70; H65
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	85.00	96.00	4	H104; H63; H96; H98
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	96.00	3	H104; H63; H96
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	92.00	98.00	2	H70; H65
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	20	I69; H72; H78; I1; H192; H69; H108; I57; H159; H140; H138; H49; I59; I6; H146; H134; H145; H141; H133; I46
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	11	I69; H72; H78; I1; H192; H69; H108; I57; H159; H140; H138
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	6	I69; H72; H78; I1; H192; H69
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	2	I69; H72
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	4	H78; I1; H192; H69
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	3	H78; I1; H192
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	2	H78; I1
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	5	H108; I57; H159; H140; H138
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	4	H108; I57; H159; H140
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	3	H108; I57; H159
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	98.00	2	I57; H159
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	94.00	99.00	9	H49; I59; I6; H146; H134; H145; H141; H133; I46
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	7	H49; I59; I6; H146; H134; H145; H141
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	6	H49; I59; I6; H146; H134; H145
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, supported in both trees	100.00	99.00	5	H49; I59; I6; H146; H134
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Not resolved in the other tree	77.00		3	H49; I59; I6
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	86.00	96.00	2	H146; H134
+Nuclear (targeted loci, ML)	Plastid (one IR, ML)	Conflict, weakly supported	100.00	70.00	2	H133; I46
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	99.00	100.00	7	H88; H48; I41; H39; I40; H44; H43
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	88.00	100.00	62	H37; I21; I74; I51; H20; I43; H26; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; H24; H35; I96; H164; H166; I58; H128; H150; H160; H104; H63; H59; H216; H70; H65; I69; H78; H72; H96; I1; H98; H192; H69; H153; H154; H108; I57; H22; H140; H159; H138; H49; I59; I6; H145; I56; H146; H134; H133; I46; H161; H141
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	97.00	100.00	26	H37; I21; I74; I51; H20; I43; H26; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; H24; H35; I96; H164; H166; I58
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	80.00	100.00	22	H20; I43; H26; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; H24; H35; I96; H164; H166; I58
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	89.00	100.00	19	H20; I43; H26; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; H24; H35; I96
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Not resolved in the other tree	97.00		2	H20; I43
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	98.00	100.00	16	H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; H24; H35; I96
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	83.00	100.00	8	H120; H23; H52; H53; H56; I5; H55; H33
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	96.00	100.00	7	H23; H52; H53; H56; I5; H55; H33
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	71.00	100.00	2	H52; H53
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	3	I5; H55; H33
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	98.00	100.00	2	H55; H33
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	7	I9; I7; I4; I85; H24; H35; I96
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	83.00	100.00	3	H164; H166; I58
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	94.00	100.00	36	H128; H150; H160; H104; H63; H59; H216; H70; H65; I69; H78; H72; H96; I1; H98; H192; H69; H153; H154; H108; I57; H22; H140; H159; H138; H49; I59; I6; H145; I56; H146; H134; H133; I46; H161; H141
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	98.00	100.00	35	H150; H160; H104; H63; H59; H216; H70; H65; I69; H78; H72; H96; I1; H98; H192; H69; H153; H154; H108; I57; H22; H140; H159; H138; H49; I59; I6; H145; I56; H146; H134; H133; I46; H161; H141
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	96.00	100.00	14	H104; H63; H59; H216; H70; H65; I69; H78; H72; H96; I1; H98; H192; H69
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	99.00	100.00	12	H104; H63; H59; H216; H70; H65; I69; H78; H72; H96; I1; H98
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	94.00	100.00	5	H216; H70; H65; I69; H78
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	79.00	100.00	3	H216; H70; H65
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	98.00	100.00	2	H216; H70
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	99.00	100.00	2	I69; H78
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	96.00	100.00	2	H96; I1
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	98.00	100.00	2	H192; H69
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	89.00	100.00	4	H153; H154; H108; I57
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	98.00	100.00	3	H154; H108; I57
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	83.00	100.00	2	H154; H108
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	74.00	100.00	6	I56; H146; H134; H133; I46; H161
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	99.00	100.00	5	I56; H146; H134; H133; I46
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	76.00	100.00	2	I56; H146
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	96.00	100.00	3	H134; H133; I46
+Plastid (one IR, ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	70.00	100.00	2	H134; H133
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	7	H88; H48; I41; H39; I40; H44; H43
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	100.00	72.00	5	H48; I41; H39; I40; H44
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	91.00	72.00	4	I41; H39; I40; H44
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	59	H148; H37; I21; I74; I51; I43; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; I96; H24; H35; H20; I69; H164; H104; H166; H63; H78; I58; H59; H72; H65; H96; I1; H70; H98; H128; H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141; H161
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	58	H37; I21; I74; I51; I43; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; I96; H24; H35; H20; I69; H164; H104; H166; H63; H78; I58; H59; H72; H65; H96; I1; H70; H98; H128; H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141; H161
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	23	H37; I21; I74; I51; I43; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; I96; H24; H35; H20; I69
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	91.00	100.00	21	H37; I21; I74; I51; I43; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; I96; H24; H35
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Not resolved in the other tree	100.00		4	H37; I21; I74; I51
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	94.00	100.00	17	I43; H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; I96; H24; H35
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	16	H120; H23; H52; H53; H56; I5; H55; H33; I19; I9; I7; I4; I85; I96; H24; H35
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	89.00	100.00	8	H120; H23; H52; H53; H56; I5; H55; H33
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	3	I5; H55; H33
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	91.00	100.00	8	I19; I9; I7; I4; I85; I96; H24; H35
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	88.00	100.00	7	I9; I7; I4; I85; I96; H24; H35
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	94.00	100.00	2	I85; I96
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	91.00	100.00	2	H20; I69
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	35	H164; H104; H166; H63; H78; I58; H59; H72; H65; H96; I1; H70; H98; H128; H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141; H161
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	82.00	100.00	3	H164; H104; H166
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	2	H164; H104
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	97.00	100.00	32	H63; H78; I58; H59; H72; H65; H96; I1; H70; H98; H128; H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141; H161
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	5	H63; H78; I58; H59; H72
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	2	H63; H78
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	94.00	100.00	3	I58; H59; H72
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	99.00	100.00	2	H59; H72
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	82.00	100.00	24	H70; H98; H128; H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141; H161
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	97.00	92.00	2	H70; H98
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	97.00	100.00	22	H128; H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141; H161
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	21	H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141; H161
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	20	H192; H69; H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	2	H192; H69
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	90.00	100.00	18	H153; H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46; H141
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	94.00	100.00	16	H160; H154; H108; I57; H140; H159; H22; H138; I59; I6; H145; I56; H134; H146; H133; I46
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	97.00	100.00	2	H108; I57
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	70.00	100.00	10	H22; H138; I59; I6; H145; I56; H134; H146; H133; I46
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, supported in both trees	100.00	100.00	5	I56; H134; H146; H133; I46
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	74.00	100.00	4	H134; H146; H133; I46
+Mitochondrion (ML)	Nuclear (targeted loci, ML)	Conflict, weakly supported	73.00	100.00	2	H146; H133

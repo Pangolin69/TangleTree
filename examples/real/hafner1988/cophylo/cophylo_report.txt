@@ -1,0 +1,36 @@
+PAIR 1
+
+Host tree: Tree A, Pocket gophers (hosts) (8 linked tips)
+Parasite tree: Tree B, Chewing lice (parasites) (10 linked tips)
+Links: 10
+Distances: host branch counts, parasite branch counts
+Principal coordinates: host no negative eigenvalues; parasite no negative eigenvalues
+
+ParaFit
+  ParaFitGlobal = 6959.2, P ≤ 0.001 (999 permutations)
+
+PACo (parasites fitted to hosts, null model r0)
+  m2 = 39.256, P < 0.001 (999 permutations)
+
+Event-based reconciliation (duplication 2, host switch 3, loss 1, cospeciation 0)
+  minimum cost 10 in 2 optimal reconciliations
+  the one shown (time-consistent): 6 cospeciations, 0 duplications, 3 host switches, 1 loss
+  across 1000 optimal reconciliations sampled at random: 6 cospeciations, 0 duplications, 3 host switches, 1 losses
+  time consistency: 1000 of 1000 sampled reconciliations can be ordered in time on the host tree
+  P = 0.0020 (cost no greater than observed in 999 random tip mappings)
+
+Links
+  host	parasite	F1	P(F1)	F2	P(F2)	residual	jackknife
+  T._talpoides	T._wardi	1690	0.00300	18.70	0.00100	2.285	5.210
+  T._bottae	T._minor	1684	0.00300	18.63	0.00100	2.437	5.538
+  T._talpoides	G._thomomyus	1209	0.00400	13.38	0.00100	2.735	6.136
+  T._bottae	G._actuosi	1546	0.0100	17.10	0.00100	3.051	7.437
+  G._bursarius	G._ewingi	718.7	0.126	7.950	0.00100	1.399	2.169
+  O._hispidus	G._chapini	-1.150	0.728	-0.01272	0.922	1.005	2.202
+  O._cavator	G._panamensis	562.7	0.158	6.225	0.00100	0.8054	1.557
+  O._underwoodi	G._setzeri	1095	0.0260	12.11	0.00100	1.234	2.685
+  O._cherriei	G._cherriei	1696	0.00200	18.76	0.00100	1.756	3.918
+  O._heterodus	G._costaricensis	1696	0.00200	18.76	0.00100	1.756	3.918
+Note: the host tree lacks some branch lengths, so its distances count branches
+Note: the parasite tree lacks some branch lengths, so its distances count branches
+

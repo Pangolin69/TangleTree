@@ -1,0 +1,42 @@
+PAIR 1
+
+Host tree: Tree A, Ficus (hosts) (16 linked tips)
+Parasite tree: Tree B, Ceratosolen (pollinating fig wasps) (16 linked tips)
+Links: 16
+Distances: host branch counts, parasite branch counts
+Principal coordinates: host no negative eigenvalues; parasite no negative eigenvalues
+
+ParaFit
+  ParaFitGlobal = 32585, P ≤ 0.001 (999 permutations)
+
+PACo (parasites fitted to hosts, null model r0)
+  m2 = 59.654, P < 0.001 (999 permutations)
+
+Event-based reconciliation (duplication 2, host switch 3, loss 1, cospeciation 0)
+  minimum cost 18 in 14 optimal reconciliations
+  the one shown (time-consistent): 11 cospeciations, 0 duplications, 4 host switches, 6 losses
+  across 1000 optimal reconciliations sampled at random: 10 to 11 cospeciations, 0 to 1 duplications, 3 to 5 host switches, 3 to 7 losses
+  time consistency: 1000 of 1000 sampled reconciliations can be ordered in time on the host tree
+  P ≤ 0.001 (cost no greater than observed in 999 random tip mappings)
+
+Links
+  host	parasite	F1	P(F1)	F2	P(F2)	residual	jackknife
+  F._variegata	C._appendiculatus	654.3	0.397	0.03923	0.164	3.415	7.202
+  F._botryoides	C._blommersii	7587	0.00300	0.4549	0.00100	1.560	3.170
+  F._sycomorus	C._arabicus	7587	0.00100	0.4549	0.00100	1.560	3.170
+  F._sur	C._capensis	4410	0.00500	0.2644	0.00100	1.972	4.283
+  F._racemosa	C._fusciceps	3242	0.0220	0.1944	0.00200	1.648	3.573
+  F._robusta	C._nexilis	66.66	0.648	0.003997	0.573	3.098	6.523
+  F._nodosa	C._grandii	66.66	0.630	0.003997	0.546	3.098	6.523
+  F._botryocarpa	C._corneri	1909	0.122	0.1145	0.00800	1.980	4.157
+  F._septica	C._bisulcatus	2967	0.0290	0.1779	0.00200	1.380	3.019
+  F._hispidioides	C._hooglandii	4109	0.00200	0.2464	0.00100	1.368	2.846
+  F._bernaysii	C._dentifer	4109	0.00500	0.2464	0.00100	1.368	2.846
+  F._itoana	C._armipes	1910	0.0480	0.1145	0.00200	0.8192	1.639
+  F._microdictya	C._kaironkenis	1910	0.0340	0.1145	0.00200	0.8192	1.639
+  F._subcuneata	C._ex_F._subcuneata	3667	0.00400	0.2199	0.00100	1.493	3.096
+  F._ochrochlora	C._medlerianus	6029	0.00100	0.3615	0.00100	1.446	3.045
+  F._adenosperma	C._riparianus	6029	0.00100	0.3615	0.00100	1.446	3.045
+Note: the host tree lacks some branch lengths, so its distances count branches
+Note: the parasite tree lacks some branch lengths, so its distances count branches
+

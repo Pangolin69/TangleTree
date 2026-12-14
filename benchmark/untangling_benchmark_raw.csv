@@ -1,0 +1,240 @@
+"id","tool","crossings","displacement","sec","n","spr"
+"p001","TangleTree, both free",0,0,0.0836,20,1
+"p001","TangleTree, one side (exact)",16,1.6,0.0079,20,1
+"p001","phytools cophylo",0,0,0.101,20,1
+"p001","input order",156,9.7,NA,20,1
+"p002","TangleTree, one side (exact)",49,1.96,0.0083,50,2
+"p002","phytools cophylo",50,2,0.34,50,2
+"p002","TangleTree, both free",0,0,0.0881,50,2
+"p002","input order",875,22.36,NA,50,2
+"p003","TangleTree, one side (exact)",352,5.66,0.0097,100,5
+"p003","TangleTree, both free",174,2.4,0.07,100,5
+"p003","phytools cophylo",365,5.3,0.948,100,5
+"p003","input order",3496,47.08,NA,100,5
+"p004","TangleTree, one side (exact)",1104,9.21,0.0155,200,10
+"p004","phytools cophylo",646,5.54,5.856,200,10
+"p004","TangleTree, both free",406,3.01,0.1422,200,10
+"p004","input order",16002,90.54,NA,200,10
+"p005","TangleTree, one side (exact)",3,0.3,8e-04,20,2
+"p005","TangleTree, both free",1,0.1,0.0105,20,2
+"p005","phytools cophylo",27,2.7,0.0869999999999997,20,2
+"p005","input order",69,5.5,NA,20,2
+"p006","TangleTree, one side (exact)",163,5,0.0024,50,5
+"p006","phytools cophylo",54,2.04,0.308,50,5
+"p006","TangleTree, both free",47,1.84,0.0312,50,5
+"p006","input order",370,10.24,NA,50,5
+"p007","TangleTree, one side (exact)",949,17.42,0.0081,100,10
+"p007","TangleTree, both free",368,5.62,0.0749,100,10
+"p007","input order",1789,24.82,NA,100,10
+"p007","phytools cophylo",647,11.28,1.416,100,10
+"p008","TangleTree, one side (exact)",3425,26.27,0.0113,200,20
+"p008","phytools cophylo",3121,24.47,3.414,200,20
+"p008","TangleTree, both free",2423,14.71,0.1049,200,20
+"p008","input order",5928,41.75,NA,200,20
+"p009","TangleTree, one side (exact)",27,2.6,5e-04,20,4
+"p009","phytools cophylo",18,1.8,0.0649999999999977,20,4
+"p009","TangleTree, both free",16,1.3,0.0058,20,4
+"p009","input order",74,4.9,NA,20,4
+"p010","TangleTree, one side (exact)",368,11.84,0.0012,50,10
+"p010","phytools cophylo",228,7.04,0.335999999999999,50,10
+"p010","TangleTree, both free",133,4.72,0.0172,50,10
+"p010","input order",521,13.8,NA,50,10
+"p011","TangleTree, one side (exact)",1149,16.92,0.0044,100,20
+"p011","phytools cophylo",1174,19,1.738,100,20
+"p011","TangleTree, both free",619,9.46,0.0424,100,20
+"p011","input order",2654,35.92,NA,100,20
+"p012","TangleTree, one side (exact)",5184,40.36,0.007,200,40
+"p012","phytools cophylo",3197,20.57,4.816,200,40
+"p012","TangleTree, both free",3208,21.36,0.0734,200,40
+"p012","input order",7373,47.41,NA,200,40
+"p013","TangleTree, one side (exact)",2,0.2,7e-04,20,1
+"p013","phytools cophylo",14,1.4,0.0779999999999994,20,1
+"p013","TangleTree, both free",0,0,0.0068,20,1
+"p013","input order",97,6.1,NA,20,1
+"p014","TangleTree, both free",0,0,0.027,50,2
+"p014","TangleTree, one side (exact)",70,2.48,0.0016,50,2
+"p014","phytools cophylo",39,1.44,0.438000000000002,50,2
+"p014","input order",496,14.4,NA,50,2
+"p015","TangleTree, one side (exact)",87,1.7,0.0018,100,5
+"p015","phytools cophylo",42,0.84,0.998999999999999,100,5
+"p015","TangleTree, both free",48,0.86,0.0245,100,5
+"p015","input order",4404,49.64,NA,100,5
+"p016","TangleTree, one side (exact)",436,3.91,0.004,200,10
+"p016","TangleTree, both free",255,2.11,0.0533,200,10
+"p016","phytools cophylo",378,2.82,3.307,200,10
+"p016","input order",9456,70.73,NA,200,10
+"p017","TangleTree, one side (exact)",6,0.5,4e-04,20,2
+"p017","phytools cophylo",2,0.2,0.111000000000001,20,2
+"p017","TangleTree, both free",2,0.2,0.0047,20,2
+"p017","input order",174,9.7,NA,20,2
+"p018","TangleTree, one side (exact)",94,3.36,0.0017,50,5
+"p018","TangleTree, both free",54,1.96,0.0251,50,5
+"p018","phytools cophylo",94,2.64,0.364999999999998,50,5
+"p018","input order",446,11.2,NA,50,5
+"p019","TangleTree, one side (exact)",439,6.3,0.0019,100,10
+"p019","phytools cophylo",464,6.56,1.253,100,10
+"p019","TangleTree, both free",297,4.68,0.0345,100,10
+"p019","input order",2077,24.18,NA,100,10
+"p020","TangleTree, one side (exact)",2291,15.81,0.0057,200,20
+"p020","TangleTree, both free",1611,12.23,0.0743,200,20
+"p020","input order",14976,93.61,NA,200,20
+"p020","phytools cophylo",1884,13.93,3.26,200,20
+"p021","TangleTree, both free",6,0.6,0.0053,20,4
+"p021","TangleTree, one side (exact)",20,1.8,7e-04,20,4
+"p021","phytools cophylo",10,1,0.0990000000000038,20,4
+"p021","input order",121,9,NA,20,4
+"p022","TangleTree, one side (exact)",228,6.84,0.0015,50,10
+"p022","phytools cophylo",129,3.64,0.43,50,10
+"p022","TangleTree, both free",150,4.76,0.0223,50,10
+"p022","input order",846,23.28,NA,50,10
+"p023","TangleTree, one side (exact)",780,13.54,0.0033,100,20
+"p023","TangleTree, both free",324,5.74,0.0399,100,20
+"p023","phytools cophylo",299,4.9,1.329,100,20
+"p023","input order",3198,38.78,NA,100,20
+"p024","TangleTree, one side (exact)",4320,28.32,0.0043,200,40
+"p024","phytools cophylo",3559,23.42,4.741,200,40
+"p024","TangleTree, both free",3062,20.6,0.0781,200,40
+"p024","input order",13456,80.11,NA,200,40
+"p025","TangleTree, one side (exact)",3,0.3,4e-04,20,1
+"p025","TangleTree, both free",0,0,0.004,20,1
+"p025","phytools cophylo",0,0,0.0420000000000016,20,1
+"p025","input order",157,9.9,NA,20,1
+"p026","TangleTree, one side (exact)",202,6.72,9e-04,50,2
+"p026","phytools cophylo",18,0.72,0.384,50,2
+"p026","TangleTree, both free",16,0.64,0.0124,50,2
+"p026","input order",546,18.4,NA,50,2
+"p027","TangleTree, one side (exact)",240,4.58,0.0018,100,5
+"p027","TangleTree, both free",72,1.42,0.0274,100,5
+"p027","input order",2220,28.92,NA,100,5
+"p027","phytools cophylo",177,2.62,1.053,100,5
+"p028","TangleTree, one side (exact)",1688,11.57,0.005,200,10
+"p028","phytools cophylo",1250,8.32,3.194,200,10
+"p028","TangleTree, both free",1112,7.71,0.0603,200,10
+"p028","input order",12813,75.02,NA,200,10
+"p029","TangleTree, one side (exact)",1,0.1,5e-04,20,2
+"p029","phytools cophylo",0,0,0.044000000000004,20,2
+"p029","TangleTree, both free",0,0,0.0055,20,2
+"p029","input order",21,1.5,NA,20,2
+"p030","TangleTree, one side (exact)",138,4.48,0.0014,50,5
+"p030","phytools cophylo",46,1.68,0.276000000000003,50,5
+"p030","TangleTree, both free",33,1.08,0.0197,50,5
+"p030","input order",813,20.2,NA,50,5
+"p031","TangleTree, one side (exact)",206,3.3,0.0018,100,10
+"p031","phytools cophylo",88,1.5,1.289,100,10
+"p031","TangleTree, both free",98,1.4,0.0264,100,10
+"p031","input order",1880,27.86,NA,100,10
+"p032","TangleTree, one side (exact)",3832,27.74,0.0031,200,20
+"p032","phytools cophylo",3183,24.42,4.447,200,20
+"p032","TangleTree, both free",3037,23.64,0.0717,200,20
+"p032","input order",6405,43.29,NA,200,20
+"p033","TangleTree, one side (exact)",26,2,4e-04,20,4
+"p033","phytools cophylo",15,1.4,0.0600000000000023,20,4
+"p033","TangleTree, both free",15,1.4,0.005,20,4
+"p033","input order",116,7.6,NA,20,4
+"p034","TangleTree, both free",149,3.88,0.0123,50,10
+"p034","TangleTree, one side (exact)",314,9.76,0.001,50,10
+"p034","phytools cophylo",234,6.8,0.277999999999999,50,10
+"p034","input order",444,12.76,NA,50,10
+"p035","TangleTree, one side (exact)",1659,24.3,0.0018,100,20
+"p035","phytools cophylo",892,13.92,1.262,100,20
+"p035","TangleTree, both free",885,14.4,0.033,100,20
+"p035","input order",2433,35.7,NA,100,20
+"p036","TangleTree, one side (exact)",5049,36.47,0.0043,200,40
+"p036","TangleTree, both free",4202,29.48,0.0754,200,40
+"p036","phytools cophylo",4170,29.4,4.482,200,40
+"p036","input order",8258,55.41,NA,200,40
+"p037","TangleTree, one side (exact)",19,1.9,4e-04,20,1
+"p037","phytools cophylo",15,1.5,0.0589999999999975,20,1
+"p037","TangleTree, both free",0,0,0.0041,20,1
+"p037","input order",126,8,NA,20,1
+"p038","TangleTree, one side (exact)",68,2.72,0.0012,50,2
+"p038","TangleTree, both free",0,0,0.0135,50,2
+"p038","phytools cophylo",108,4.32,0.240000000000002,50,2
+"p038","input order",383,11.08,NA,50,2
+"p039","TangleTree, one side (exact)",1218,16.74,0.0017,100,5
+"p039","phytools cophylo",1166,20.66,0.845999999999997,100,5
+"p039","TangleTree, both free",67,1.12,0.0279,100,5
+"p039","input order",3110,48.9,NA,100,5
+"p040","TangleTree, one side (exact)",652,4.75,0.005,200,10
+"p040","TangleTree, both free",465,4.02,0.0728,200,10
+"p040","input order",11006,71.67,NA,200,10
+"p040","phytools cophylo",1037,7.02,3.088,200,10
+"p041","TangleTree, both free",9,0.8,0.0054,20,2
+"p041","TangleTree, one side (exact)",12,0.9,5e-04,20,2
+"p041","phytools cophylo",9,0.8,0.0500000000000114,20,2
+"p041","input order",22,1.9,NA,20,2
+"p042","TangleTree, one side (exact)",98,2.68,9e-04,50,5
+"p042","phytools cophylo",72,1.96,0.367000000000004,50,5
+"p042","TangleTree, both free",50,1.96,0.02,50,5
+"p042","input order",914,22.52,NA,50,5
+"p043","TangleTree, one side (exact)",624,10.34,0.0024,100,10
+"p043","TangleTree, both free",243,4,0.0345,100,10
+"p043","phytools cophylo",468,8.16,0.757000000000005,100,10
+"p043","input order",3669,45.86,NA,100,10
+"p044","TangleTree, one side (exact)",3632,29.71,0.0039,200,20
+"p044","phytools cophylo",2614,20.18,4.075,200,20
+"p044","TangleTree, both free",2462,20.58,0.0734,200,20
+"p044","input order",6644,44.98,NA,200,20
+"p045","TangleTree, one side (exact)",18,1.5,4e-04,20,4
+"p045","TangleTree, both free",5,0.5,0.0064,20,4
+"p045","phytools cophylo",8,0.7,0.162000000000006,20,4
+"p045","input order",153,9.4,NA,20,4
+"p046","TangleTree, one side (exact)",219,7.68,0.001,50,10
+"p046","phytools cophylo",89,3.32,0.376000000000005,50,10
+"p046","TangleTree, both free",99,3.68,0.0169,50,10
+"p046","input order",756,22.24,NA,50,10
+"p047","TangleTree, one side (exact)",647,9.52,0.002,100,20
+"p047","TangleTree, both free",272,4.74,0.036,100,20
+"p047","input order",1951,26.22,NA,100,20
+"p047","phytools cophylo",586,8.7,1.318,100,20
+"p048","TangleTree, one side (exact)",6630,45.23,0.0036,200,40
+"p048","phytools cophylo",4083,29.83,5.247,200,40
+"p048","TangleTree, both free",3049,21.21,0.099,200,40
+"p048","input order",9277,58.75,NA,200,40
+"p049","TangleTree, one side (exact)",0,0,4e-04,20,1
+"p049","phytools cophylo",1,0.1,0.0590000000000117,20,1
+"p049","TangleTree, both free",0,0,0.0058,20,1
+"p049","input order",170,9.8,NA,20,1
+"p050","TangleTree, one side (exact)",24,0.92,0.001,50,2
+"p050","phytools cophylo",18,0.72,0.469999999999999,50,2
+"p050","TangleTree, both free",7,0.28,0.0142,50,2
+"p050","input order",1034,24.6,NA,50,2
+"p051","TangleTree, one side (exact)",141,2.68,0.0018,100,5
+"p051","phytools cophylo",148,2.96,1.02000000000001,100,5
+"p051","TangleTree, both free",95,1.84,0.0369,100,5
+"p051","input order",949,13.18,NA,100,5
+"p052","TangleTree, one side (exact)",3064,23.38,0.0034,200,10
+"p052","phytools cophylo",1242,9.71,5.502,200,10
+"p052","TangleTree, both free",1771,14.12,0.0604,200,10
+"p052","input order",11827,75.41,NA,200,10
+"p053","TangleTree, one side (exact)",29,2.5,4e-04,20,2
+"p053","phytools cophylo",0,0,0.0529999999999973,20,2
+"p053","TangleTree, both free",1,0.1,0.0071,20,2
+"p053","input order",111,9.2,NA,20,2
+"p054","TangleTree, both free",15,0.6,0.0151,50,5
+"p054","TangleTree, one side (exact)",73,2.64,0.001,50,5
+"p054","phytools cophylo",31,1.2,0.265000000000001,50,5
+"p054","input order",344,10.76,NA,50,5
+"p055","TangleTree, one side (exact)",1025,16.72,0.0017,100,10
+"p055","phytools cophylo",568,8.76,1.00800000000001,100,10
+"p055","TangleTree, both free",483,7.78,0.0357,100,10
+"p055","input order",2856,38.76,NA,100,10
+"p056","TangleTree, one side (exact)",3694,27,0.0032,200,20
+"p056","TangleTree, both free",1702,12.17,0.0689,200,20
+"p056","phytools cophylo",1562,11.22,4.358,200,20
+"p056","input order",6997,48.47,NA,200,20
+"p057","TangleTree, one side (exact)",28,2.6,5e-04,20,4
+"p057","phytools cophylo",16,1.4,0.0589999999999975,20,4
+"p057","TangleTree, both free",0,0,0.0073,20,4
+"p057","input order",114,8.3,NA,20,4
+"p058","TangleTree, one side (exact)",189,5.32,0.0015,50,10
+"p058","TangleTree, both free",108,3.32,0.018,50,10
+"p058","input order",625,16.72,NA,50,10
+"p059","TangleTree, one side (exact)",908,13.6,0.0027,100,20
+"p059","phytools cophylo",741,10.04,1.26900000000001,100,20
+"p059","TangleTree, both free",561,7.1,0.0525,100,20
+"p059","input order",3497,43.92,NA,100,20
+"p060","TangleTree, one side (exact)",4394,33.52,0.0048,200,40
+"p060","TangleTree, both free",3307,23.39,0.1044,200,40
+"p060","input order",6767,46.09,NA,200,40
+"p060","phytools cophylo",3702,25.76,4.35799999999999,200,40
