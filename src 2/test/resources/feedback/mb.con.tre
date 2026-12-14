@@ -1,0 +1,16 @@
+#NEXUS
+[ID: 1234567890]
+begin trees;
+   translate
+       1	Solanum_lycopersicum_LA1589,
+       2	Solanum_commersonii_PI243503,
+       3	Solanum_commersonii_PI558050,
+       4	Solanum_malmeanum_PI472834,
+       5	Solanum_chacoense_PI230580,
+       6	Solanum_tuberosum_DM1-3,
+       7	Solanum_stoloniferum_PI160224,
+       8	Solanum_demissum_PI161729,
+       9	Solanum_etuberosum_PI245939
+       ;
+   tree con_50_majrule = [&U] (1[&prob=1.0e+00,prob_stddev=0.0e+00]:4.1e-02[&length_mean=4.1e-02],((2[&prob=1.0e+00]:2.1e-03,(3[&prob=1.0e+00]:1.3e-03,4[&prob=1.0e+00]:1.8e-03)[&prob=9.1e-01,prob_stddev=2.1e-02]:9.0e-04)[&prob=1.0e+00]:5.1e-03,((5[&prob=1.0e+00]:3.0e-03,6[&prob=1.0e+00]:2.7e-03)[&prob=6.3e-01]:1.2e-03,(7[&prob=1.0e+00]:2.2e-03,8[&prob=1.0e+00]:2.5e-03)[&prob=1.0e+00]:1.9e-03)[&prob=9.9e-01]:3.3e-03)[&prob=1.0e+00]:2.1e-02,9[&prob=1.0e+00]:1.8e-02);
+end;
