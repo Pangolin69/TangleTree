@@ -1,0 +1,10 @@
+# Synthetic values for demonstration only; not results of real coalescent tests.
+Status,Taxa in the clade (smaller side of the split),×1 (%),×2 (%),×4 (%),Flag
+absent from reference tree,"G03 t0; G03 t5; G03 t4; G03 t1; G03 t7; G03 t3; G03 t2; G03 t6; G02 t1; G02 t7; G02 t5; G02 t0; G02 t6; G02 t4; G02 t2; G02 t3",3.77,4.87,6.22,
+absent from reference tree,"G14 t4; G14 t5",0.63,0.17,0.13,rare
+absent from reference tree,"G07 t3; G07 t0; G07 t1; G07 t6",0.83,0.73,0.16,rare
+absent from reference tree,"G11 t2; G11 t6",10.79,13.33,21.29,
+absent from reference tree,"G00 t3; G00 t2; G00 t6; G00 t0; G00 t1",7.66,8.80,11.94,
+absent from reference tree,"G06 t6; G06 t1; G06 t2",3.54,3.63,5.12,
+absent from reference tree,"G12 t5; G12 t6; G12 t2; G12 t1; G12 t3",0.32,0.10,0.01,rare
+absent from reference tree,"G11 t2; G11 t6; G11 t3; G11 t1; G11 t0; G11 t5",0.62,0.13,0.00,rare
