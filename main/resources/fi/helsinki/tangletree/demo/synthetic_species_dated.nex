@@ -1,0 +1,4 @@
+#NEXUS
+begin trees;
+	tree TREE1 = [&R] ((('S. alpha'[&height=0.0]:1.2000,'S. beta'[&height=0.0]:1.2000)[&posterior=0.99,height=1.200,height_95%_HPD={0.960,1.500}]:2.2000,('S. gamma'[&height=0.0]:2.1000,('S. delta'[&height=0.0]:0.8000,'S. epsilon'[&height=0.0]:0.8000)[&posterior=0.71,height=0.800,height_95%_HPD={0.640,1.000}]:1.3000)[&posterior=0.97,height=2.100,height_95%_HPD={1.680,2.625}]:1.3000)[&posterior=1.00,height=3.400,height_95%_HPD={2.720,4.250}]:1.6000,(('S. zeta'[&height=0.0]:1.6000,'S. eta'[&height=0.0]:1.6000)[&posterior=0.88,height=1.600,height_95%_HPD={1.280,2.000}]:1.3000,'S. theta'[&height=0.0]:2.9000)[&posterior=0.62,height=2.900,height_95%_HPD={2.320,3.625}]:2.1000)[&posterior=1.00,height=5.000,height_95%_HPD={4.000,6.250}];
+end;

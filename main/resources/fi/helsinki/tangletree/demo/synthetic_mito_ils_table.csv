@@ -1,0 +1,5 @@
+# Synthetic values for demonstration only; not results of real coalescent tests.
+Status,Taxa in the clade (smaller side of the split),×1 (%),×2 (%),×4 (%),Flag
+absent from reference tree,"Delhey s.n.; Boldrini & Boechat 264; CST s.n.",3.42,3.56,5.20,
+absent from reference tree,"Boldrini & Boechat 264; CST s.n.",0.59,0.48,0.01,rare
+absent from reference tree,"Correll 707A; Okada 5628",20.91,22.82,35.29,

@@ -1,0 +1,7 @@
+# Demonstration values in the format of TreesPy Table S5, chosen to reproduce the labels of Fig. 7; not the published table.
+Status,Accessions in the plastid clade (smaller side of the split),×1 (%),×2 (%),×4 (%),Flag
+absent from nuclear tree,Delhey s.n.; Boldrini & Boechat 264; CST s.n.; Okada 4583; Okada 5059; Hawkes 706,0.13,0.05,0.01,rare
+absent from nuclear tree,Boldrini & Boechat 264; CST s.n.,8.8,12.6,17.9,
+absent from nuclear tree,Spooner & Salas 7204; Spooner 6739; Ochoa 15584; Waterfall & Wallis 13489; Hjerting 56; Sleumer 3566; Hawkes 3706; Correll 707A; Okada 5628,0.02,0.01,0.00,rare
+absent from nuclear tree,Spooner & Salas 7204; Spooner 6739; Ochoa 15584; Waterfall & Wallis 13489,0.06,0.02,0.00,rare
+present in nuclear tree,Bordas s.n.; Okada 7309; Hjerting 6377; Hawkes 3196,,,,

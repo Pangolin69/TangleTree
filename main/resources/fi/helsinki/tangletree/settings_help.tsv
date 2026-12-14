@@ -1,0 +1,155 @@
+key	tab	label	description
+alignLabels	Layout	Align tip labels (phylograms)	
+annotationPt	Layout	Annotations	
+associationFile	Taxa	Association table	Each row names tips to connect (e.g. parasite and host, accession and species); one tip may appear on many rows
+autoItalic	Taxa	Italicise a leading binomial (Genus species)	Or write *italic* and **bold** in display names, e.g. *S. chacoense* Hawkes 3196
+branchWidthPt	Layout	Branch width (pt)	
+bundleScale	Connectors	Bundled line width growth	Connectors carrying several taxa (triangles, many-to-many) widen with the square root of the count
+conflictMap	Compare	Colour branches by conflict	Branches missing from the compared tree are coloured: conflict supported in both trees, weak conflict, or not resolved there
+conflictReference	Compare	Conflict reference tree	Tree that branch conflicts are mapped against (0 = A, 1 = B and so on); that tree itself is compared with its neighbour
+conflictWidthPt	Compare	Line width (pt)	
+connectorAlpha	Connectors	Opacity	
+connectorColour	Connectors	Single colour	
+connectorColourMode	Connectors	Colour	
+connectorStyle	Connectors	Style	
+connectorWidthMm	Layout	Connector width (mm, auto)	Used when the figure width is 0
+connectorWidthPt	Connectors	Width (pt)	
+cophyloCorrection	Compare	Correction for negative eigenvalues	Principal coordinates of tree distances usually have negative eigenvalues; ParaFit needs a correction
+cophyloDistances	Compare	Distances	Patristic distances among linked tips
+cophyloHostLeft1	Compare	Host tree, pair 1-2	The host (or species) tree; the other tree is the parasite (or gene) tree
+cophyloHostLeft2	Compare	Host tree, pair 2-3	
+cophyloInFigure	Compare	Show results in the figure	Saved with the project; the tests are run again when it is opened or rendered from the command line
+cophyloPermutations	Compare	Permutations	For ParaFit and PACo
+cophyloSeed	Compare	Random seed	
+cospeciationColour	Compare	Cospeciation	
+curvature	Connectors	Curvature	0.5 gives the S-curves of Fig. 7
+dataColumns	Taxa	Columns to show	Extra columns of the mapping table, separated by ';'. Add :heat for a colour scale, e.g. year:heat; ploidy
+dataHighColour	Taxa	Heat high	
+dataLowColour	Taxa	Heat low	
+dimStraight	Connectors	Fade connectors that stay level	Puts the eye on taxa that move between trees
+displayTemplate	Taxa	Display template	e.g. $2
+dpi	Legend & export	Raster resolution (dpi)	PNG and TIFF
+dtlDuplication	Compare	Duplication cost	eMPRess default 2
+dtlLoss	Compare	Loss cost	eMPRess default 1
+dtlPermutations	Compare	Random tip mappings	For the reconciliation P value
+dtlTransfer	Compare	Host switch cost	eMPRess default 3
+duplicationColour	Compare	Duplication	
+eventMarkerPt	Compare	Event marker size (pt)	
+figureWidthMm	Layout	Figure width (mm, 0 = auto)	Connector space is adjusted to reach this width; 183 mm = 7.2 in double column
+fontFamily	Layout	Font	
+greyUnmatched	Taxa	Grey out taxa without a partner in a neighbouring tree	
+groupTemplate	Taxa	Group template	e.g. $1
+hardColour	Compare	Supported conflict	
+highlightAlpha	Connectors	Highlighted opacity	
+highlightWidthPt	Connectors	Highlighted width (pt)	
+ilsCompatibleColour	Compare	Compatible with ILS	
+ilsCompatibleDecimals	Compare	Decimals for compatible (\u2265)	
+ilsCompatibleLegend	Compare	Legend for compatible	Empty: compatible with ILS
+ilsRareColour	Compare	Rare under ILS	
+ilsRareDecimals	Compare	Decimals for rare (\u2264)	
+ilsRareLegend	Compare	Legend for rare	Empty: rare under ILS (\u2264threshold% of simulated trees)
+ilsRareThreshold	Compare	Rare when at most (% of trees)	Used when the table has no Flag column
+ilsShowValues	Compare	Show values beside branches	\u2264 largest value for rare branches, \u2265 smallest for compatible ones
+inkColour	Layout	Branch colour	
+italicBinomials	Taxa	Species names in italics	Genus and species (and subsp., var. or f. epithets) are set in italics, e.g. Solanum commersonii PI243503; names from a mapping table keep their own markup
+italicLabels	Taxa	Italic tip labels	
+iterations	Untangle	Rounds between trees	
+journalPreset	Legend & export	Journal size	Name of the journal size preset used by the figure check; set it with --preset
+keepSharedOnly	Taxa	Keep only taxa present in every tree	
+labelColour	Layout	Label colour	
+labelPt	Layout	Tip labels	
+labelRegex	Taxa	Label regex	Java regex matched against whole raw labels, e.g. \\d+_S_(\\w{3})_(.+)_S\\d+
+ladderizeReference	Untangle	Ladderize the reference (no order file)	
+leaderColour	Connectors	Leader colour	
+leaderDotted	Connectors	Dotted (off = solid)	
+leaderWidthPt	Connectors	Leader width (pt)	
+leaders	Connectors	Dotted leaders from labels	
+legendGroupsItalic	Legend & export	Italic group names	
+legendPt	Layout	Legend	
+legendSupport	Legend & export	Support dots in legend	
+linkAlpha	Compare	Link significance level	For colouring connectors by ParaFit link tests
+linkCongruentColour	Compare	Congruent links	
+linkIncongruentColour	Compare	Other links	
+mappingFile	Taxa	Mapping table	Tab, comma or semicolon separated with a header: label, display, group, highlight
+marginMm	Layout	Margin (mm)	
+matchBy	Taxa	Match taxa by	
+middleFacesLeft	Layout	Middle tree faces left (three-way)	The middle tree's labels face tree A; dotted leaders pass through it to the tree C connectors
+minLinePt	Legend & export	Thinnest line (pt)	For the pre-export check
+minTextPt	Legend & export	Smallest text (pt)	For the pre-export check
+objective	Untangle	Goal	Fewest crossings (exact per tree against fixed neighbours) or least taxon displacement
+outgroupLast	Untangle	Outgroup at the bottom	
+pacoJackknifeMaxLinks	Compare	PACo jackknife up to (links)	One Procrustes fit per link; slow for large trees
+pacoNull	Compare	PACo null model	
+pacoSymmetric	Compare	Symmetric PACo	Off fits the parasite configuration to the host one, as paco by default; on treats both alike (m2 between 0 and 1)
+parafitUseF2	Compare	Colour links by ParaFitLink2	Off uses ParaFitLink1
+pdfEmbedFonts	Legend & export	Embed fonts in PDF	Keep PDF text editable with the font embedded; when off, text is drawn as outlines
+referenceTree	Untangle	Reference tree	Tree whose tip order stays fixed when untangling against a reference (0 = A, 1 = B ...)
+refineFlips	Untangle	Refine by single flips	After untangling, try rotating single nodes and keep each rotation that removes crossings
+replacements	Taxa	Replacements	old=new pairs separated by ';', e.g. Brucher=Brücher
+restarts	Untangle	Random restarts (all free)	
+rootStubMm	Layout	Root stub (mm)	
+rowHeightMm	Layout	Row height (mm)	
+runPaco	Compare	PACo	Balbuena et al. (2013), as the paco package, with jackknifed link residuals
+runParaFit	Compare	ParaFit	Legendre et al. (2002), as ape::parafit, with link tests
+runReconciliation	Compare	Event-based reconciliation	Most parsimonious cospeciation, duplication, host switch and loss events (Bansal et al. 2012 algorithm, as in eMPRess)
+seed	Untangle	Random seed	Same seed, same layout
+shadeAlphaEnd	Connectors	Opacity at connectors	
+shadeAlphaStart	Connectors	Opacity at tree	
+shadeIntoTreeMm	Connectors	Reach into tree (mm)	
+shading	Connectors	Shade group blocks	
+shorterTrees	Layout	Trees with fewer taxa	Placement of a tree with fewer rows than the tallest one, e.g. 30 nuclear tips against 54 plastome tips
+showEvents	Compare	Mark reconciliation events	On the parasite tree, beside the node
+showIls	Compare	Mark tested branches	Tables are chosen per tree in the Trees tab
+showLegend	Legend & export	Show legend	
+showSubtitles	Legend & export	Show subtitles	
+showTitles	Legend & export	Show tree titles	
+showUnresolved	Compare	Mark branches not resolved in the compared tree	
+softColour	Compare	Weak conflict	
+staticColour	Connectors	Colour of taxa that keep their place	
+strongLegend	Legend & export	Filled dot text	Leave empty for automatic text
+subtitleColour	Layout	Subtitle colour	
+subtitlePt	Layout	Subtitles	
+supportDotPt	Layout	Support dot size (pt)	
+svgTextAsPaths	Legend & export	SVG text as outlines	Off keeps editable text; PDF text is always outlined
+throughLeaders	Connectors	Leaders through the middle tree	
+tipDotPt	Layout	Tip dot size (pt)	
+tipDots	Layout	Coloured tip dots	
+tipLabelGapMm	Layout	Tip to label gap (mm)	
+tipOrderFile	Untangle	Tip order file	One name per line, top to bottom, fixes the reference tree (e.g. the order drawn in another figure)
+titlePt	Layout	Titles	
+transferColour	Compare	Host switch	
+transparentBackground	Legend & export	Transparent background (PNG, SVG)	
+treeX.autoSubtitle	Trees	Automatic subtitle	Writes 'branches with <support> < <threshold> collapsed' when collapsing is on
+treeX.collapse	Trees	Collapse branches below the weak threshold	
+treeX.collapseClades	Trees	Nodes removed by hand	Clades (sorted tip labels joined by ;) collapsed with Delete in the figure, one per line; Restore deleted nodes clears it
+treeX.figTreeColours	Trees	Use FigTree colours in the file	Branch and label colours saved by FigTree as [&!color=...] comments
+treeX.heightKey	Trees	Height key	
+treeX.hpdKey	Trees	Age interval key	e.g. height_95%_HPD from TreeAnnotator
+treeX.ilsFile	Trees	ILS test table	Branchwise ILS test results for this tree (e.g. TreesPy Table S5): taxa column, frequency columns (%), optional Status and Flag
+treeX.outgroup	Trees	Outgroup taxa	Tip labels or display names separated by ';'. Support stays with its split when rerooting.
+treeX.path	Trees	Tree file	Newick or NEXUS. The first tree is used unless set below.
+treeX.phylogram	Trees	Use branch lengths (phylogram)	Off: cladogram with aligned tips, as in Fig. 7
+treeX.prune	Trees	Prune taxa	Tip labels or display names separated by ';'
+treeX.scaleBar	Trees	Scale bar or time axis	Drawn for phylograms and dated trees
+treeX.showData	Trees	Show data columns beside this tree	Columns are chosen in the Taxa tab
+treeX.showHpd	Trees	Show age intervals as bars	
+treeX.strong	Trees	Strong threshold	Filled dots from here
+treeX.subtitle	Trees	Subtitle	Used when the automatic subtitle is off
+treeX.supportComponent	Trees	Value in node labels	IQ-TREE writes SH-aLRT/UFBoot; the last value is UFBoot
+treeX.supportDisplay	Trees	Show support as	
+treeX.supportKey	Trees	Support from comment key	Read support from [&key=value] comments instead of node labels. Left blank, numbers in the labels are used, else pp1 (ASTRAL), posterior (BEAST), prob (MrBayes), PP, support or bootstrap
+treeX.supportName	Trees	Support name	Shown in the legend and methods. Leave blank to name it from the data: UFBoot or SH-aLRT for IQ-TREE a/b labels, LPP for ASTRAL, PP for posteriors and values up to 1, BS for values up to 100
+treeX.timeTree	Trees	Draw on a time axis	Node ages from the height annotation (BEAST) or from branch lengths
+treeX.timeUnit	Trees	Time unit	
+treeX.title	Trees	Title	
+treeX.treeIndexInFile	Trees	Tree number in file	
+treeX.treeWidthMm	Trees	Tree width (mm)	
+treeX.weak	Trees	Weak threshold	Open dots from here; branches below it collapse when collapsing is on
+treeX.wedgeMinTips	Trees	Smallest clade to collapse (tips)	
+treeX.wedgeRows	Trees	Triangle height (rows)	
+treeX.wedges	Trees	Collapse single-group clades into triangles	Clades whose tips all belong to one group are drawn as one triangle; their connectors are bundled
+underscoresToSpaces	Taxa	Underscores to spaces	
+unmatchedColour	Taxa	Colour of taxa without a partner	
+unresolvedColour	Compare	Not resolved	
+untangle	Untangle	Method	
+weakLegend	Legend & export	Open dot text	Leave empty for automatic text
