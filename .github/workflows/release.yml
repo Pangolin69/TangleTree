@@ -1,0 +1,133 @@
+name: Release
+
+# Push a tag such as v1.0.0 to build installers for Windows, macOS and Linux
+# and attach them, with the runnable jar, to a GitHub release.
+# Signing is optional: it runs only when the repository secrets below are set.
+#   macOS: MACOS_CERTIFICATE (base64 .p12 Developer ID Application), MACOS_CERTIFICATE_PASSWORD,
+#          MACOS_SIGNING_NAME (e.g. "Peter Poczai (TEAMID)"), APPLE_ID, APPLE_TEAM_ID, APPLE_APP_PASSWORD
+#   Windows: WINDOWS_CERTIFICATE (base64 .pfx), WINDOWS_CERTIFICATE_PASSWORD
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  jar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+      - run: mvn -B verify
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jar
+          path: target/TangleTree.jar
+
+  installers:
+    needs: jar
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            type: deb
+            icon: packaging/tangletree_512.png
+          - os: windows-latest
+            type: msi
+            icon: packaging/TangleTree.ico
+          - os: macos-latest
+            type: dmg
+            icon: packaging/TangleTree.icns
+    runs-on: ${{ matrix.os }}
+    env:
+      MACOS_CERTIFICATE: ${{ secrets.MACOS_CERTIFICATE }}
+      WINDOWS_CERTIFICATE: ${{ secrets.WINDOWS_CERTIFICATE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/download-artifact@v4
+        with:
+          name: jar
+          path: input
+      - name: Version from the tag
+        shell: bash
+        run: echo "APP_VERSION=${GITHUB_REF_NAME#v}" >> "$GITHUB_ENV"
+
+      - name: Import the macOS signing certificate
+        if: runner.os == 'macOS' && env.MACOS_CERTIFICATE != ''
+        shell: bash
+        run: |
+          echo "$MACOS_CERTIFICATE" | base64 --decode > cert.p12
+          security create-keychain -p ci build.keychain
+          security default-keychain -s build.keychain
+          security unlock-keychain -p ci build.keychain
+          security import cert.p12 -k build.keychain -P "${{ secrets.MACOS_CERTIFICATE_PASSWORD }}" -T /usr/bin/codesign
+          security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k ci build.keychain
+          echo "MACOS_SIGNING_NAME=${{ secrets.MACOS_SIGNING_NAME }}" >> "$GITHUB_ENV"
+
+      - name: Build the installer
+        shell: bash
+        run: |
+          # arguments in an array, so names with spaces stay whole
+          args=(--name TangleTree --app-version "$APP_VERSION" --vendor "University of Helsinki"
+                --description "Coloured tanglegrams of phylogenetic trees"
+                --input input --main-jar TangleTree.jar --main-class fi.helsinki.tangletree.TangleTree
+                --icon "${{ matrix.icon }}" --type "${{ matrix.type }}" --dest dist)
+          if [ "${{ runner.os }}" = "Windows" ]; then args+=(--win-menu --win-shortcut --win-dir-chooser); fi
+          if [ "${{ runner.os }}" = "Linux" ]; then args+=(--linux-shortcut --linux-menu-group Science); fi
+          if [ "${{ runner.os }}" = "macOS" ] && [ -n "${MACOS_SIGNING_NAME:-}" ]; then
+            args+=(--mac-sign --mac-signing-key-user-name "$MACOS_SIGNING_NAME")
+          fi
+          jpackage "${args[@]}"
+
+      - name: Notarise the macOS disk image
+        if: runner.os == 'macOS' && env.MACOS_CERTIFICATE != ''
+        shell: bash
+        run: |
+          xcrun notarytool submit dist/*.dmg --apple-id "${{ secrets.APPLE_ID }}" --team-id "${{ secrets.APPLE_TEAM_ID }}" \
+            --password "${{ secrets.APPLE_APP_PASSWORD }}" --wait
+          xcrun stapler staple dist/*.dmg
+
+      - name: Sign the Windows installer
+        if: runner.os == 'Windows' && env.WINDOWS_CERTIFICATE != ''
+        shell: pwsh
+        run: |
+          [IO.File]::WriteAllBytes("cert.pfx", [Convert]::FromBase64String($env:WINDOWS_CERTIFICATE))
+          $signtool = Get-ChildItem "C:\Program Files (x86)\Windows Kits\10\bin" -Recurse -Filter signtool.exe | Where-Object { $_.FullName -match "x64" } | Select-Object -First 1
+          & $signtool.FullName sign /f cert.pfx /p "${{ secrets.WINDOWS_CERTIFICATE_PASSWORD }}" /fd SHA256 /tr http://timestamp.digicert.com /td SHA256 (Get-ChildItem dist\*.msi).FullName
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installer-${{ matrix.type }}
+          path: dist/*
+
+  release:
+    needs: [jar, installers]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+      - name: Checksums
+        run: |
+          for f in out/jar/TangleTree.jar out/installer-*/*; do
+            (cd "$(dirname "$f")" && sha256sum "$(basename "$f")")
+          done > out/SHA256SUMS.txt
+          cat out/SHA256SUMS.txt
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            out/jar/TangleTree.jar
+            out/installer-*/*
+            out/SHA256SUMS.txt
+          generate_release_notes: true
