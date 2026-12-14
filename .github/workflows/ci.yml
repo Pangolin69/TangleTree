@@ -23,6 +23,7 @@ jobs:
       - name: Build and run the unit tests
         run: mvn -B verify
       - name: Render the demo figures from the command line
+        shell: bash
         run: java -Djava.awt.headless=true -jar target/TangleTree.jar --demo demo-out
       - uses: actions/upload-artifact@v4
         if: matrix.os == 'ubuntu-latest'
